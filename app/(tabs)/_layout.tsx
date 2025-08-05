@@ -24,7 +24,14 @@ const _layout = () => {
             name="profile"
             options={{
                 headerShown:false,
-                title:"Austin"
+                title:"Austin",
+                tabBarIcon:({focused}) => (
+                    <View>
+                        <Image className='size-5'
+                            source={icons.Profile}
+                        />
+                    </View>
+                )
             }}
         />
     </Tabs>
